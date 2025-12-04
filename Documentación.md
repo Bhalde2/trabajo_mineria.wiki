@@ -91,3 +91,25 @@ La solución se diseñó de manera modular y escalable, y se compone de los sigu
 - Facilita mantenimiento, depuración y ampliación futura.
 
 ---
+
+## Capturas del dashboard y API
+
+### Dashboard
+
+<img width="800" height="400" alt="imageMineria" src="https://github.com/user-attachments/assets/ef0c0d31-9596-4e29-9499-1f2e7c363e23" />
+
+
+### Api (FastAPI)
+
+<img width="800" height="400" alt="imageMineria1" src="https://github.com/user-attachments/assets/22e56a58-687d-439b-9c50-238dc25831c1" />
+
+---
+
+
+
+## Conclusiones
+
+- Se logró construir un sistema completo y funcional que cubre todo el  flujo de Machine Learning: **Preprocesamiento** => **despliegue** => **consumo de predicciones**.
+- El modelo **Random Forest** obtuvo un desempeño sólido, adecuado para estimar precios de viviendas.
+- La arquitectura modular facilita mantener y escalar el proyecto.
+- El ***dashboard*** hace que el sistema sea accesible incluso para usuarios sin conocimientos técnicos.
