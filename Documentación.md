@@ -92,7 +92,7 @@ La solución se diseñó de manera modular y escalable, y se compone de los sigu
 
 ---
 
-## 📝 Descripción del Proyecto
+## Descripción del Proyecto
 
 El proyecto **Housing Price Prediction** es una aplicación que utiliza técnicas de *Machine Learning* para **estimar el precio de una vivienda** a partir de sus características principales, como superficie, número de habitaciones y ubicación.  
 El sistema combina tres componentes clave:
