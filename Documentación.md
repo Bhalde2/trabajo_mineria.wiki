@@ -105,7 +105,15 @@ La solución se diseñó de manera modular y escalable, y se compone de los sigu
 
 ---
 
+## Evidencia de pruebas
 
+<img width="900" height="450" alt="evidenciaEda" src="https://github.com/user-attachments/assets/38b6fb18-6ea6-49dd-9fdd-af75d49c0b83" />
+
+<img width="900" height="400" alt="evidenciaTrain" src="https://github.com/user-attachments/assets/276fafd5-edf1-4e19-968c-3c73d49fa6ee" />
+
+<img width="900" height="200" alt="evidenciaGenerateDataSet" src="https://github.com/user-attachments/assets/e37caede-f957-4d33-9115-b41afc3c992d" />
+
+---
 
 ## Conclusiones
 
